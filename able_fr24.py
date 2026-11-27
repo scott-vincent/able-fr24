@@ -26,6 +26,9 @@ def fixCallsign(callsign):
     if callsign == "ABLE1E":
         callsign = "ABLE10"
 
+    if callsign == "ABLE2E":
+        callsign = "ABLE09"
+
     if len(callsign) < 4 or callsign[0] != "G":
         return callsign
 
@@ -50,6 +53,8 @@ def fixCallsign(callsign):
         callsign = "ABLE07"
     elif suffix == "SAUP":
         callsign = "ABLE08"
+    elif suffix == "OFWD":
+        callsign = "ABLE09"
     elif suffix == "OFTR":
         callsign = "ABLE10"
     elif suffix == "XXXXX":
