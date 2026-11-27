@@ -41,8 +41,6 @@ def fixCallsign(callsign):
         callsign = "ABLE01"
     elif suffix == "OMJA":
         callsign = "ABLE02"
-    elif suffix == "BCIR":
-        callsign = "ABLE03"
     elif suffix == "BMFP":
         callsign = "ABLE04"
     elif suffix == "IDOO":
